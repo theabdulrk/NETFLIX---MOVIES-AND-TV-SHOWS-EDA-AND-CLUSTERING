@@ -183,8 +183,8 @@ The notebook's `predict_cluster()` and `recommend()` functions show how to assig
 - Deploy the recommender as a **Streamlit** web app
 
 ## 👤 Author
-**Saurabh** – BCA, IAGI Degree College
-- GitHub: [@your-username](https://github.com/your-username)
-- LinkedIn: add your link
+**ABDUL REHMAN KHAN** – BCA - AI/ML, IAGI Degree College
+- GitHub: https://github.com/theabdulrk
+- LinkedIn: https://www.linkedin.com/in/abdul-rehman-khan-6a03443a4?utm_source=share_via&utm_content=profile&utm_medium=member_android
 
 ⭐ If you found this useful, please star the repo!
